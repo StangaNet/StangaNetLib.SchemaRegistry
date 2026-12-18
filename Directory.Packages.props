@@ -4,8 +4,8 @@
   </PropertyGroup>
   <ItemGroup>
     <!-- StangaNetLib foundation — pin Resilience 1.0.0 (1.0.1 feed nuspec was poisoned with ME 10) -->
-    <PackageVersion Include="StangaNetLib.Core" Version="1.0.1" />
-    <PackageVersion Include="StangaNetLib.Resilience" Version="1.0.2" />
+    <PackageVersion Include="StangaNetLib.Core" Version="2.0.0" />
+    <PackageVersion Include="StangaNetLib.Resilience" Version="2.0.0" />
     <!-- JSON Schema validation -->
     <PackageVersion Include="JsonSchema.Net" Version="9.7.3" />
     <!-- Explicit pin: JsonSchema.Net 7.x packaging bug — declared dep is 4.0.0 but runtime requires 5.x -->
