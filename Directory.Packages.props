@@ -8,7 +8,7 @@
     <PackageVersion Include="StangaNetLib.Resilience" Version="2.0.0" />
     <!-- JSON Schema validation -->
     <PackageVersion Include="JsonSchema.Net" Version="9.7.3" />
-    <!-- Explicit pin: JsonSchema.Net 7.x packaging bug — declared dep is 4.0.0 but runtime requires 5.x -->
+    <!-- Explicit pin: keep in step with the JsonPointer.Net version JsonSchema.Net depends on -->
     <PackageVersion Include="JsonPointer.Net" Version="7.1.1" />
     <!-- Runtime dependencies — Microsoft.Extensions.* on the lowest TFM line (net10) for multi-targeting (net10/net11) -->
     <PackageVersion Include="Microsoft.Extensions.Configuration.Abstractions" Version="10.0.16" />

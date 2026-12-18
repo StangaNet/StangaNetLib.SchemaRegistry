@@ -51,7 +51,7 @@ internal sealed class SchemaValidator : ISchemaValidator
 
         try
         {
-            var jsonSchema = _schemaCache.GetOrAdd(schema.JsonSchemaContent, JsonSchema.FromText);
+            var jsonSchema = _schemaCache.GetOrAdd(schema.JsonSchemaContent, JsonSchemaParsing.Parse);
             var element = JsonDocument.Parse(jsonPayload).RootElement;
             var results = jsonSchema.Evaluate(element, new EvaluationOptions { OutputFormat = OutputFormat.Hierarchical });
 

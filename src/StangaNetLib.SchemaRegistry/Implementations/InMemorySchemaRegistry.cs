@@ -35,7 +35,7 @@ internal sealed class InMemorySchemaRegistry : ISchemaRegistry
 
         try
         {
-            JsonSchema.FromText(jsonSchemaContent);
+            JsonSchemaParsing.Parse(jsonSchemaContent);
         }
         catch (Exception ex)
         {
