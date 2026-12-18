@@ -8,6 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 
+## [1.1.1] - 2026-12-18
+
+### Changed
+- Update dependencies: `JsonPointer.Net` 5.0.0 → 5.3.1, `JsonSchema.Net` 7.0.0 → 7.4.0, `StangaNetLib.Core` 1.0.0 → 1.0.1, `StangaNetLib.Resilience` 1.0.0 → 1.0.2.
+- Update test dependencies and align repository tooling (EditorConfig, .gitattributes, .gitignore, Directory.Build.props).
+
 ## [1.1.0] - 2026-10-23
 
 ### Added
@@ -32,6 +38,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Depends on `StangaNetLib.Core` 1.0.0 and `StangaNetLib.Resilience` 1.0.0; Microsoft.Extensions.* pinned to 8.x.
 - CI via shared StangaNet reusable workflow (push / PR / manual; publish outside PRs).
 
-[Unreleased]: https://github.com/StangaNet/StangaNetLib.SchemaRegistry/compare/v1.0.1...HEAD
+[Unreleased]: https://github.com/StangaNet/StangaNetLib.SchemaRegistry/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/StangaNet/StangaNetLib.SchemaRegistry/compare/v1.1.0...v1.1.1
 [1.0.1]: https://github.com/StangaNet/StangaNetLib.SchemaRegistry/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/StangaNet/StangaNetLib.SchemaRegistry/releases/tag/v1.0.0
